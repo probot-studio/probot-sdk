@@ -339,6 +339,7 @@ examples log.
 | AprilTagFieldPose | 2,038,974 | 73,448 |
 | ArcadeDriveGamepad | 1,847,390 | 73,776 |
 | ArmSimulation | 1,941,966 | 76,976 |
+| BTS7960Drive | 1,844,442 | 73,736 |
 | BoardozaClimate | 1,859,286 | 74,568 |
 | BoardozaEveDisplay | 1,862,690 | 74,116 |
 | BoardozaGnss | 1,871,018 | 74,656 |
