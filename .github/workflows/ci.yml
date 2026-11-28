@@ -62,7 +62,7 @@ jobs:
 
   esp32s3:
     runs-on: ubuntu-24.04
-    timeout-minutes: ${{ github.server_url == 'https://github.com' && 90 || 200 }}
+    timeout-minutes: ${{ github.server_url == 'https://github.com' && 90 || 170 }}
     steps:
       - uses: actions/checkout@v4
 
@@ -93,7 +93,7 @@ jobs:
 
   examples:
     runs-on: ubuntu-24.04
-    timeout-minutes: ${{ github.server_url == 'https://github.com' && 120 || 240 }}
+    timeout-minutes: ${{ github.server_url == 'https://github.com' && 120 || 170 }}
     steps:
       - uses: actions/checkout@v4
 
@@ -154,7 +154,7 @@ jobs:
   qemu:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
-    timeout-minutes: ${{ github.server_url == 'https://github.com' && 120 || 180 }}
+    timeout-minutes: ${{ github.server_url == 'https://github.com' && 120 || 170 }}
     steps:
       - uses: actions/checkout@v4
 
