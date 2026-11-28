@@ -32,7 +32,7 @@ env:
 jobs:
   host:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: ${{ github.server_url == 'https://github.com' && 60 || 170 }}
     steps:
       - uses: actions/checkout@v4
 
