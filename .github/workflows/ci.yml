@@ -51,7 +51,7 @@ jobs:
       - name: Check out probot-core
         uses: actions/checkout@v4
         with:
-          repository: probot-studio/probot-core
+          repository: ${{ github.server_url == 'https://github.com' && 'probot-studio/probot-core' || 'tunapro/github-probot-core' }}
           ref: ${{ env.PROBOT_CORE_REF }}
           path: .upstream/probot-core
           # a private core repository needs a read token in this secret
@@ -100,7 +100,7 @@ jobs:
       - name: Check out probot-core
         uses: actions/checkout@v4
         with:
-          repository: probot-studio/probot-core
+          repository: ${{ github.server_url == 'https://github.com' && 'probot-studio/probot-core' || 'tunapro/github-probot-core' }}
           ref: ${{ env.PROBOT_CORE_REF }}
           path: .upstream/probot-core
           # a private core repository needs a read token in this secret
@@ -141,7 +141,7 @@ jobs:
       - name: Check out the oldest supported probot-core
         uses: actions/checkout@v4
         with:
-          repository: probot-studio/probot-core
+          repository: ${{ github.server_url == 'https://github.com' && 'probot-studio/probot-core' || 'tunapro/github-probot-core' }}
           ref: ${{ env.PROBOT_CORE_OLDEST_REF }}
           path: .upstream/probot-core-oldest
           token: ${{ secrets.PROBOT_CORE_TOKEN || github.token }}
