@@ -9,6 +9,7 @@
   },
   "handwritten": [
     "AprilTagFieldPose",
+    "BTS7960Drive",
     "BoardozaClimate",
     "BoardozaEveDisplay",
     "BoardozaGnss",

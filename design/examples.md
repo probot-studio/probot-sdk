@@ -12,8 +12,9 @@ refreshes the ids once the ports follow upstream (design/PORT.md section 2).
 
 The hand-written prosdk examples that existed before this port (HalSmoke, TimedRobotDifferential,
 OpModeRobotExample, TimesliceRobotExample, CommandBasedRobot, DriversShowcase, AprilTagFieldPose)
-are unchanged. The nine Boardoza examples were added later (section "Boardoza examples"). All
-hand-written examples are listed under `"handwritten"` in `tools/upstream/examples.json`.
+are unchanged. The nine Boardoza examples were added later (section "Boardoza examples"), and
+BTS7960Drive (split arcade drive on two BTS7960/IBT-2 modules). All hand-written examples are
+listed under `"handwritten"` in `tools/upstream/examples.json`.
 
 ## Porting rules
 
